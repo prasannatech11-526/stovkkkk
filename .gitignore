@@ -1,0 +1,22 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# SQLite Database
+*.db
+*.sqlite3
+stationery.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# App specific
+app nn.js
+app nn 3.js
